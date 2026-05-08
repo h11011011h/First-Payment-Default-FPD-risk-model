@@ -9,10 +9,10 @@ from features.truvision import extract_fpd_signals
 
 # 1. Mock Data for Subprime Risk (Simulating TransUnion/Plaid)
 data = {
-    'current_total_balance': [5000, 1000, 8000, 1200, 15000],
-    'avg_balance_12m': [1500, 1100, 2000, 1300, 3000],
-    'st_lending_inquiries_count': [5, 0, 8, 1, 12],
-    'fpd_target': [1, 0, 1, 0, 1] # 1 = Defaulted on first payment
+    'current_total_balance': [10000, 1000, 15000, 1200, 20000], # Extreme high vs low
+    'avg_balance_12m': [2000, 1100, 2500, 1300, 3000],        # Spikes vs stability
+    'st_lending_inquiries_count': [10, 0, 12, 1, 15],         # High velocity vs none
+    'fpd_target': [1, 0, 1, 0, 1]                             # Defaults matched to high risk
 }
 
 df = pd.DataFrame(data)
